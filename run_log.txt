@@ -498,7 +498,7 @@ API KEY exists? true
       "name": "models/gemini-omni-1.1-flash",
       "version": "001",
       "displayName": "Gemini Omni 1.1 Flash",
-      "description": "Gemini Omni 1.1 Flash ",
+      "description": "Gemini Omni 1.1 Flash",
       "inputTokenLimit": 131072,
       "outputTokenLimit": 65536,
       "supportedGenerationMethods": [
@@ -809,6 +809,22 @@ API KEY exists? true
       "thinking": true
     },
     {
+      "name": "models/gemini-transcribe-1",
+      "version": "gemini-transcribe-1",
+      "displayName": "Gemini Transcribe 1",
+      "description": "Gemini Transcribe 1",
+      "inputTokenLimit": 1048576,
+      "outputTokenLimit": 262144,
+      "supportedGenerationMethods": [
+        "generateContent",
+        "countTokens"
+      ],
+      "temperature": 1,
+      "topP": 0.95,
+      "topK": 64,
+      "maxTemperature": 2
+    },
+    {
       "name": "models/antigravity-preview-05-2026",
       "version": "0.1",
       "displayName": "Antigravity Agent Preview",
@@ -860,38 +876,17 @@ API KEY exists? true
       "topK": 64,
       "maxTemperature": 2,
       "thinking": true
-    },
-    {
-      "name": "models/deep-research-preview-04-2026",
-      "version": "deepthink-exp-05-20",
-      "displayName": "Deep Research Preview (Apr-21-2026)",
-      "description": "Preview release (April 21th, 2026) of Deep Research",
-      "inputTokenLimit": 1048576,
-      "outputTokenLimit": 65536,
-      "supportedGenerationMethods": [
-        "generateContent",
-        "countTokens"
-      ],
-      "temperature": 1,
-      "topP": 0.95,
-      "topK": 64,
-      "maxTemperature": 2,
-      "thinking": true
     }
   ],
-  "nextPageToken": "CiRtb2RlbHMvZGVlcC1yZXNlYXJjaC1wcmV2aWV3LTA0LTIwMjY="
+  "nextPageToken": "Cihtb2RlbHMvZGVlcC1yZXNlYXJjaC1tYXgtcHJldmlldy0wNC0yMDI2"
 }
-Fetching from https://cointelegraph.com/rss/tag/bitcoin...
-
---- Generating Viral Article for Finance & Crypto: Bitcoin consolidates near $47K as traders await Fed’s tone on rates ---
-Fetching from https://www.lifehack.org/feed...
-
---- Generating Viral Article for Lifestyle & Travel: Does Apple Watch Track Stress? The Best Stress Monitor Apps for Apple Watch ---
-Fetching from https://khn.org/feed/...
-
---- Generating Viral Article for Health & Disease: Getting Health Advice From Influencers? Here’s How You Know Who To Trust ---
+Fetching from https://www.lonelyplanet.com/news/rss...
 Fetching from https://techcrunch.com/feed/...
 
---- Generating Viral Article for Tech & AI: Senator Hawley introduces a data center moratorium bill, the first from a Republican ---
+--- Generating Viral Article for Tech & AI: Nvidia’s stock gives back its Huang bump entirely ---
+Fetching from https://feeds.a.dj.com/rss/WSJLinks.xml...
+Fetching from http://rss.cnn.com/rss/cnn_topstories.rss...
+
+--- Generating Viral Article for US News: Newly released video shows scene of Jeremy Renner's snowplow accident ---
 
 🚀 Success: Generated 0 stories.
