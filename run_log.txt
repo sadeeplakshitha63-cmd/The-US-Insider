@@ -880,15 +880,15 @@ API KEY exists? true
   ],
   "nextPageToken": "CiFtb2RlbHMvYW50aWdyYXZpdHktcHJldmlldy1sYXRlc3Q="
 }
-Fetching from https://www.wired.com/feed/rss...
-
---- Generating Viral Article for Tech & AI: Tesla Driver Assistance Gets the Green Light in Europe—With a More Honest Name ---
-Fetching from https://feeds.a.dj.com/rss/WSJLinks.xml...
-Fetching from https://www.lifehack.org/feed...
-
---- Generating Viral Article for Lifestyle & Travel: Life Coach vs Therapist: How to Tell Which One You Need ---
 Fetching from http://feeds.foxnews.com/foxnews/national...
 
---- Generating Viral Article for US News: Investigators probe small-town alderman’s stabbing death as homicide, stay silent on possible political motive ---
+--- Generating Viral Article for US News: Florida sheriff says no charges in death of newly elected commissioner’s son killed while camping ---
+Fetching from https://www.theverge.com/rss/index.xml...
+
+--- Generating Viral Article for Tech & AI: Sky blue is the future of LG’s RGB LED TVs ---
+Fetching from https://www.lonelyplanet.com/news/rss...
+Fetching from https://cointelegraph.com/rss/tag/bitcoin...
+
+--- Generating Viral Article for Finance & Crypto: Bitcoin ETFs draw $571M in first weekly inflows in seven weeks ---
 
 🚀 Success: Generated 0 stories.
